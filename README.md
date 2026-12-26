@@ -1,18 +1,18 @@
-<!-- Animated Header Banner -->
+<!-- Animated Header Banner (Dark Green Theme) -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=190&section=header&text=Gauri%20Surange&fontSize=44&fontColor=fff&animation=twinkling&fontAlignY=32&desc=AI/ML%20%E2%80%A2%20Data%20Analytics%20%E2%80%A2%20Computer%20Engineering%20'27&descAlignY=56&descSize=16" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:040d08,50:0a2e1d,100:00a86b&height=190&section=header&text=Gauri%20Surange&fontSize=44&fontColor=fff&animation=twinkling&fontAlignY=32&desc=AI/ML%20%E2%80%A2%20Data%20Analytics%20%E2%80%A2%20Computer%20Engineering%20'27&descAlignY=56&descSize=16" width="100%" />
 </p>
 
 <!-- Animated Typing SVG -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=21&duration=2500&pause=800&color=A855F7&center=true&vCenter=true&width=650&lines=Hey!+I'm+Gauri+Surange+%F0%9F%91%8B;Turning+raw+data+into+intelligent+models+%F0%9F%A7%A0;Solar+Flare+Forecasting+%40+ISRO+Hackathon+%E2%98%80%EF%B8%8F;Building+end-to-end+ML+%26+Cloud+pipelines+%E2%98%81%EF%B8%8F" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=21&duration=2500&pause=800&color=00E676&center=true&vCenter=true&width=650&lines=Hey!+I'm+Gauri+Surange+%F0%9F%91%8B;Turning+raw+data+into+intelligent+models+%F0%9F%A7%A0;Solar+Flare+Forecasting+%40+ISRO+Hackathon+%E2%98%80%EF%B8%8F;Building+end-to-end+ML+%26+Cloud+pipelines+%E2%98%81%EF%B8%8F" alt="Typing SVG" />
 </p>
 
 <!-- Social & Profile View Badges -->
 <p align="center">
   <a href="https://linkedin.com/in/gauri-surange-bbab23289"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:gaurisurange@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=SsGauriii&label=PROFILE+VIEWS&color=7C3AED&style=for-the-badge" />
+  <img src="https://komarev.com/ghpvc/?username=SsGauriii&label=PROFILE+VIEWS&color=00A86B&style=for-the-badge" />
 </p>
 
 <!-- Animated Divider -->
@@ -22,8 +22,9 @@
 
 ### 💫 About Me
 
+<!-- Replace ./banner-bg.gif with your uploaded GIF filename if different -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif" width="320" alt="Coding Animation" />
+  <img src="./banner-bg.gif" width="100%" alt="Telemetry Data Animation" />
 </p>
 
 ```python
@@ -74,7 +75,7 @@ class GauriSurange:
   <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
   <img src="https://img.shields.io/badge/IBM_Cloud-1261FE?style=flat-square&logo=ibmcloud&logoColor=white" />
   <img src="https://img.shields.io/badge/SAP_Analytics-0FAAFF?style=flat-square&logo=sap&logoColor=white" />
-  <img src="https://img.shields.io/badge/Librosa-7C3AED?style=flat-square" />
+  <img src="https://img.shields.io/badge/Librosa-00A86B?style=flat-square" />
 </p>
 
 <!-- Animated Divider -->
@@ -85,12 +86,12 @@ class GauriSurange:
 ### 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SsGauriii&show_icons=true&theme=tokyonight&hide_border=true" height="155" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SsGauriii&layout=compact&theme=tokyonight&hide_border=true" height="155" />
+  <img src="https://github-readme-stats.vercel.app/api?username=SsGauriii&show_icons=true&theme=chartreuse-dark&hide_border=true" height="155" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SsGauriii&layout=compact&theme=chartreuse-dark&hide_border=true" height="155" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SsGauriii&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SsGauriii&theme=chartreuse-dark&hide_border=true" />
 </p>
 
 ---
@@ -99,7 +100,7 @@ class GauriSurange:
   <i>"Without data, you’re just another person with an opinion." — W. Edwards Deming</i>
 </p>
 
-<!-- Animated Footer Wave -->
+<!-- Animated Footer Wave (Dark Green Theme) -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:040d08,50:0a2e1d,100:00a86b&height=100&section=footer" width="100%" />
 </p>
