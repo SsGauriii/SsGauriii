@@ -24,7 +24,7 @@
 
 <!-- Replace ./banner-bg.gif with your uploaded GIF filename if different -->
 <p align="center">
-  <img src="./banner-bg.gif" width="100%" alt="Telemetry Data Animation" />
+  <img src="./banner-bg.gif" width="100%" alt="Gauri Surange Telemetry Bio" />
 </p>
 
 ```python
