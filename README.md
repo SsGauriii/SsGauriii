@@ -20,11 +20,11 @@
 ### 💫 About Me
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:040d08,50:0a2e1d,100:00a86b&height=95&section=header&text=GAURI%20SURANGE%20%E2%80%A2%20B.TECH%20CE%20'27&fontSize=24&fontColor=00E676&animation=twinkling&fontAlignY=55" width="100%" alt="Header Animation" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1A050A,50:800F2F,100:FF4D6D&height=95&section=header&text=GAURI%20SURANGE%20%E2%80%A2%20B.TECH%20CE%20'27&fontSize=24&fontColor=FFE5EC&animation=twinkling&fontAlignY=55" width="100%" alt="Red and Pink Header" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=2600&pause=900&color=00E676&background=040D08&center=true&vCenter=true&width=720&height=52&lines=%3E+loading+aditya-l1+telemetry...+%5BOK%5D;%3E+pipelines%3A+elevance+(ML)+%26+ibm+skillsbuild+(AI%2FCloud);%3E+status%3A+turning+messy+datasets+into+working+models" alt="Animated Telemetry Status" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=2600&pause=900&color=FF758F&background=1A050A&center=true&vCenter=true&width=720&height=52&lines=%3E+loading+aditya-l1+telemetry...+%5BOK%5D;%3E+pipelines%3A+elevance+(ML)+%26+ibm+skillsbuild+(AI%2FCloud);%3E+status%3A+turning+messy+datasets+into+working+models" alt="Red and Pink Typing Status" />
 </p>
 
 ```python
