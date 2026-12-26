@@ -56,7 +56,7 @@ class GauriSurange:
 
 | Project | Stack | Impact |
 | :--- | :--- | :--- |
-| **☀️ Solar Flare Forecasting** *(ISRO Hackathon / BAH 2026)* | `Python` `LSTM` `TensorFlow` | Parsed Aditya-L1 X-ray telemetry; **92% accuracy** predicting solar flares |
+| **[💇 Gender Detection via Hair](https://github.com/SsGauriii/Gender-Detection-via-Hair-) | TypeScript | Detects gender based on hair length and estimated age |
 | **🐱 Feline Vocalization Emotion Classifier** | `Librosa` `MFCC` `Scikit-Learn` | Audio classification pipeline achieving **85% accuracy**; cut manual prep by **40%** |
 | **📊 Securitisation & Risk Analytics** *(Zetheta Algorithms)* | `Power BI` `DAX` `Excel` | Financial risk profiling, ECL frameworks & interactive stakeholder dashboards |
 
