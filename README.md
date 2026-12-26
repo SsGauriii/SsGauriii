@@ -56,7 +56,7 @@ class GauriSurange:
 
 | Project | Stack | Impact |
 | :--- | :--- | :--- |
-| **[💇 Gender Detection via Hair | `TypeScript` `Python`  | Detects gender based on hair length and estimated age |
+| **💇 Gender Detection via Hair** | `TypeScript` `Python`  | Detects gender based on hair length and estimated age |
 | **🐱 Feline Vocalization Emotion Classifier** | `Librosa` `MFCC` `Scikit-Learn` | Audio classification pipeline achieving **85% accuracy**; cut manual prep by **40%** |
 | **📊 Securitisation & Risk Analytics** *(Zetheta Algorithms)* | `Power BI` `DAX` `Excel` | Financial risk profiling, ECL frameworks & interactive stakeholder dashboards |
 
