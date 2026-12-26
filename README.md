@@ -1,6 +1,6 @@
 <!-- Animated Header Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=190&section=header&text=Gauri%20Surange&fontSize=44&fontColor=fff&animation=twinkling&fontAlignY=32&desc=AI/ML%20Engineer%20%E2%80%A2%20Data%20Analytics%20%E2%80%A2%20Computer%20Engineering%20'27&descAlignY=56&descSize=16" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=190&section=header&text=Gauri%20Surange&fontSize=44&fontColor=fff&animation=twinkling&fontAlignY=32&desc=AI/ML%20%E2%80%A2%20Data%20Analytics%20%E2%80%A2%20Computer%20Engineering%20'27&descAlignY=56&descSize=16" width="100%" />
 </p>
 
 <!-- Animated Typing SVG -->
