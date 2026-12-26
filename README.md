@@ -17,6 +17,11 @@
 </p>
 
 <!-- Animated Divider -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF4D6D,50:C9184A,100:FF8FAB&height=6&section=header" width="100%" alt="Animated Divider" />
+</p>
+
+### 💫 About Me
 
 ### 💫 About Me
 
