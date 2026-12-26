@@ -105,5 +105,5 @@ class GauriSurange:
 
 <!-- Animated Footer Wave (Dark Green Theme) -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:040d08,50:0a2e1d,100:00a86b&height=100&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A050A,50:800F2F,100:FF4D6D&height=120&section=footer" width="100%" alt="Footer Wave" />
 </p>
