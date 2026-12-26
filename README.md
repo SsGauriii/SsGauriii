@@ -17,11 +17,12 @@
 </p>
 
 <!-- Animated Divider -->
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF4D6D,50:C9184A,100:FF8FAB&height=6&section=header" width="100%" alt="Animated Divider" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=14&duration=1800&pause=400&color=00C6FF&center=true&vCenter=true&width=720&height=28&lines=%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81%E2%94%81;%E2%97%86+TELEMETRY+STREAM+%E2%97%86;%E2%96%B8+INITIALIZING+PROFILE+%E2%97%82" alt="Blue Animated Divider" />
 </p>
 
-### 💫 About Me
+
 
 ### 💫 About Me
 
