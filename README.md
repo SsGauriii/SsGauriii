@@ -1,7 +1,8 @@
 <!-- Animated Header Banner (Dark Green Theme) -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:040d08,50:0a2e1d,100:00a86b&height=190&section=header&text=Gauri%20Surange&fontSize=44&fontColor=fff&animation=twinkling&fontAlignY=32&desc=AI/ML%20%E2%80%A2%20Data%20Analytics%20%E2%80%A2%20Computer%20Engineering%20'27&descAlignY=56&descSize=16" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A050A,50:800F2F,100:FF4D6D&height=170&section=header&text=Gauri%20Surange&fontSize=42&fontColor=FFE5EC&animation=twinkling&fontAlignY=38&desc=AI%2FML%20%E2%80%A2%20Data%20Analytics%20%E2%80%A2%20B.Tech%20CE%20'27&descAlignY=58&descAlign=50" width="100%" alt="Gauri Surange Banner" />
 </p>
+
 
 <!-- Animated Typing SVG -->
 <p align="center">
