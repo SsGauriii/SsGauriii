@@ -19,8 +19,9 @@
 <!-- Animated Divider -->
 
 ### 💫 About Me
+
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=2600&pause=900&color=FF758F&background=1A050A&center=true&vCenter=true&width=720&height=52&lines=%3E+loading+aditya-l1+telemetry...+%5BOK%5D;%3E+pipelines%3A+elevance+(ML)+%26+ibm+skillsbuild+(AI%2FCloud);%3E+status%3A+turning+messy+datasets+into+working+models" alt="Red and Pink Typing Status" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=2600&pause=900&color=FF758F&background=0D1117&center=true&vCenter=true&width=720&height=52&lines=%3E+loading+aditya-l1+telemetry...+%5BOK%5D;%3E+pipelines%3A+elevance+(ML)+%26+ibm+skillsbuild+(AI%2FCloud);%3E+status%3A+turning+messy+datasets+into+working+models" alt="Typing Status" />
 </p>
 
 ```python
