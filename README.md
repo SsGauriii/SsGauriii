@@ -68,7 +68,7 @@ class GauriSurange:
 ### 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,cpp,mysql,tensorflow,sklearn,git,github,vscode&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,java,cpp,ts,mysql,tensorflow,sklearn,git,github,vscode&theme=dark" />
 </p>
 
 <p align="center">
