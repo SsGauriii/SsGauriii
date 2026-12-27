@@ -79,6 +79,7 @@ class GauriSurange:
   <img src="https://img.shields.io/badge/IBM_Cloud-1261FE?style=flat-square&logo=ibmcloud&logoColor=white" />
   <img src="https://img.shields.io/badge/SAP_Analytics-0FAAFF?style=flat-square&logo=sap&logoColor=white" />
   <img src="https://img.shields.io/badge/Librosa-00A86B?style=flat-square" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
 </p>
 
 <!-- Animated Divider -->
@@ -88,9 +89,7 @@ class GauriSurange:
 
 ### 📊 GitHub Analytics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SsGauriii&show_icons=true&theme=chartreuse-dark&hide_border=true" height="155" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SsGauriii&layout=compact&theme=chartreuse-dark&hide_border=true" height="155" />
+
 </p>
 
 <p align="center">
