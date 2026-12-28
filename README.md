@@ -21,7 +21,7 @@ Final-year Computer Engineering student at SITRC, Nashik (2023–2027). I work w
 | :--- | :--- | :--- |
 | [Predictive Maintenance](https://github.com/SsGauriii/Predictive-Maintenance-AICTE-PROJECT) | Predicts machine failures from sensor data | Python, Machine Learning |
 | [Securitisation Risk Analytics](https://github.com/SsGauriii/Zetheta-Data-Analyst-Securitisation) | Risk analysis and dashboards for structured finance | Power BI, DAX, Excel |
-| [Senior Visitor Reporter](https://github.com/SsGauriii/Senior-Visitor-Reporter) | Visitor reporting application | See repository |
+| [Senior Visitor Reporter](https://github.com/SsGauriii/Senior-Visitor-Reporter) ([live demo](https://senior-visitor-reporter.vercel.app)) | Spots senior shoppers in real time from a camera, photo or video, all in the browser, and exports a visitor log | React, TypeScript, Vite, Tailwind, face-api |
 | [Gender Detection via Hair](https://github.com/SsGauriii/Gender-Detection-via-Hair-) | Classifies images using hair length and estimated age | Python, TypeScript |
 
 <!-- Add after uploading:
@@ -35,3 +35,7 @@ Final-year Computer Engineering student at SITRC, Nashik (2023–2027). I work w
 </p>
 
 SQL · REST APIs · LLM API integration · Pandas · NumPy · Power BI · Excel · Librosa · IBM Cloud
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A050A,50:800F2F,100:FF4D6D&height=120&section=footer" width="100%" alt="Footer wave" />
+</p>
